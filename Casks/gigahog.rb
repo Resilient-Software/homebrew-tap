@@ -1,6 +1,6 @@
 cask "gigahog" do
-  version "0.1.17"
-  sha256 "1d9aa3c3487164be49cfa998a9a2501b847959100cbfd20fdd78c1e1060b1976"
+  version "0.1.18"
+  sha256 "3f54960694fddad3db4315d96c65e11f062fb023054043bfee19d8cc55dadbdc"
 
   url "https://gigahog.com/releases/#{version}/Gigahog-#{version}.dmg"
   name "Gigahog"
